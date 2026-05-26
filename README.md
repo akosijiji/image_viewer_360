@@ -1,4 +1,4 @@
-# 360 Image Viewer
+# Image Viewer 360
 
 `image_viewer_360` is a Flutter widget for presenting 360-degree product image sequences. It supports drag rotation, zoom, autoplay, frame preloading, and cache warming for network images.
 
@@ -17,7 +17,7 @@ Add the package to your app:
 
 ```yaml
 dependencies:
-  image_viewer_360: ^0.1.0
+  image_viewer_360: ^0.1.1
 ```
 
 Then import it:
