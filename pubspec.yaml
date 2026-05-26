@@ -1,0 +1,28 @@
+name: image_viewer_360
+description: A Flutter widget for smooth 360-degree product image viewers with drag, zoom, autoplay, and frame preloading.
+version: 0.1.0
+homepage: https://github.com/akosijiji/image_viewer_360
+repository: https://github.com/akosijiji/image_viewer_360
+issue_tracker: https://github.com/akosijiji/image_viewer_360/issues
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  cached_network_image: ^3.4.1
+  flutter:
+    sdk: flutter
+  flutter_cache_manager: ^3.4.1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+topics:
+  - flutter
+  - image-viewer
+  - product-viewer
+  - ecommerce
+  - widgets

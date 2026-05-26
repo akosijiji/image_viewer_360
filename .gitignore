@@ -1,0 +1,13 @@
+# Dart and Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+build/
+doc/api/
+pubspec.lock
+
+# IDEs and OS files
+.DS_Store
+.idea/
+*.iml
